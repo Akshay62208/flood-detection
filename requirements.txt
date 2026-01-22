@@ -1,0 +1,7 @@
+streamlit
+fastai==1.0.61
+opencv-python
+matplotlib
+numpy
+pandas
+scikit-image
